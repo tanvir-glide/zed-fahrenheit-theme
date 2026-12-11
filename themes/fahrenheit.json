@@ -146,7 +146,50 @@
           { "cursor": "#ffaf5f", "background": "#ffaf5f", "selection": "#ffaf5f44" },
           { "cursor": "#875f5f", "background": "#875f5f", "selection": "#875f5f44" },
           { "cursor": "#ffd7af", "background": "#ffd7af", "selection": "#ffd7af44" }
-        ]
+        ],
+
+        "syntax": {
+          "attribute": { "color": "#ffaf5f" },
+          "boolean": { "color": "#5f87af" },
+          "comment": { "color": "#875f5f" },
+          "comment.doc": { "color": "#875f5f" },
+          "constant": { "color": "#ffffff" },
+          "constructor": { "color": "#ffd7af" },
+          "embedded": { "color": "#ffffff" },
+          "emphasis": { "color": "#d7875f" },
+          "emphasis.strong": { "color": "#ffffff", "font_weight": 700 },
+          "enum": { "color": "#ffd7af" },
+          "function": { "color": "#ffd787" },
+          "hint": { "color": "#875f5f" },
+          "keyword": { "color": "#d75f00" },
+          "label": { "color": "#d75f00" },
+          "lifetime": { "color": "#5f87af" },
+          "link_text": { "color": "#875f5f" },
+          "link_uri": { "color": "#875f5f" },
+          "number": { "color": "#5f87af" },
+          "operator": { "color": "#d7875f" },
+          "predictive": { "color": "#875f5f" },
+          "preproc": { "color": "#ffaf5f" },
+          "primary": { "color": "#ffffff" },
+          "property": { "color": "#a8a8a8" },
+          "punctuation": { "color": "#d7875f" },
+          "punctuation.bracket": { "color": "#d7875f" },
+          "punctuation.delimiter": { "color": "#d7875f" },
+          "punctuation.list_marker": { "color": "#d7875f" },
+          "punctuation.special": { "color": "#ffaf5f" },
+          "string": { "color": "#d7af87" },
+          "string.escape": { "color": "#ffaf5f" },
+          "string.regex": { "color": "#ffaf5f" },
+          "string.special": { "color": "#ffaf5f" },
+          "string.special.symbol": { "color": "#ffaf5f" },
+          "tag": { "color": "#d75f00" },
+          "text.literal": { "color": "#d7af87" },
+          "title": { "color": "#ffffd7", "font_weight": 700 },
+          "type": { "color": "#ffd7af" },
+          "variable": { "color": "#a8a8a8" },
+          "variable.special": { "color": "#d7875f" },
+          "variant": { "color": "#ffd7af" }
+        }
       }
     }
   ]
