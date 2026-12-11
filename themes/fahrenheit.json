@@ -70,7 +70,29 @@
         "scrollbar.thumb.hover_background": "#875f5faa",
         "scrollbar.thumb.border": "#00000000",
         "scrollbar.track.background": "#000000",
-        "scrollbar.track.border": "#000000"
+        "scrollbar.track.border": "#000000",
+
+        "terminal.background": "#000000",
+        "terminal.foreground": "#ffffff",
+        "terminal.bright_foreground": "#ffffff",
+        "terminal.dim_foreground": "#a8a8a8",
+        "terminal.ansi.background": "#000000",
+        "terminal.ansi.black": "#000000",
+        "terminal.ansi.red": "#870000",
+        "terminal.ansi.green": "#d7af87",
+        "terminal.ansi.yellow": "#ffd75f",
+        "terminal.ansi.blue": "#5f87af",
+        "terminal.ansi.magenta": "#875f5f",
+        "terminal.ansi.cyan": "#ffaf5f",
+        "terminal.ansi.white": "#ffffff",
+        "terminal.ansi.bright_black": "#262626",
+        "terminal.ansi.bright_red": "#d75f00",
+        "terminal.ansi.bright_green": "#ffd7af",
+        "terminal.ansi.bright_yellow": "#ffaf5f",
+        "terminal.ansi.bright_blue": "#5f87af",
+        "terminal.ansi.bright_magenta": "#d7875f",
+        "terminal.ansi.bright_cyan": "#ffffd7",
+        "terminal.ansi.bright_white": "#ffffff"
       }
     }
   ]
