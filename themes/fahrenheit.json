@@ -135,7 +135,18 @@
         "ignored.border": "#875f5f",
         "hidden": "#875f5f",
         "hidden.background": "#875f5f22",
-        "hidden.border": "#875f5f"
+        "hidden.border": "#875f5f",
+
+        "players": [
+          { "cursor": "#d75f00", "background": "#d75f00", "selection": "#ffaf5f44" },
+          { "cursor": "#5f87af", "background": "#5f87af", "selection": "#5f87af44" },
+          { "cursor": "#ffd75f", "background": "#ffd75f", "selection": "#ffd75f44" },
+          { "cursor": "#d7af87", "background": "#d7af87", "selection": "#d7af8744" },
+          { "cursor": "#d7875f", "background": "#d7875f", "selection": "#d7875f44" },
+          { "cursor": "#ffaf5f", "background": "#ffaf5f", "selection": "#ffaf5f44" },
+          { "cursor": "#875f5f", "background": "#875f5f", "selection": "#875f5f44" },
+          { "cursor": "#ffd7af", "background": "#ffd7af", "selection": "#ffd7af44" }
+        ]
       }
     }
   ]
