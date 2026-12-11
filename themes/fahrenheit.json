@@ -1,0 +1,30 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Fahrenheit",
+  "author": "Your Name",
+  "themes": [
+    {
+      "name": "Fahrenheit",
+      "appearance": "dark",
+      "style": {
+        "background": "#000000",
+        "editor.background": "#000000",
+        "editor.foreground": "#ffffff",
+        "editor.gutter.background": "#000000",
+        "editor.subheader.background": "#000000",
+        "editor.active_line.background": "#262626",
+        "editor.highlighted_line.background": "#262626",
+        "editor.line_number": "#af875f",
+        "editor.active_line_number": "#ffd7af",
+        "editor.invisible": "#262626",
+        "editor.wrap_guide": "#262626",
+        "editor.active_wrap_guide": "#875f5f",
+        "editor.indent_guide": "#262626",
+        "editor.indent_guide_active": "#875f5f",
+        "editor.document_highlight.read_background": "#d7af8733",
+        "editor.document_highlight.write_background": "#d7af8755",
+        "search.match_background": "#d7af8766"
+      }
+    }
+  ]
+}
