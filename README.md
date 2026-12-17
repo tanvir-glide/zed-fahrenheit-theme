@@ -12,7 +12,7 @@ Use these steps to install the theme as a dev extension:
 2. Open Zed.
 3. Open the command palette.
 4. Run `zed: install dev extension`.
-5. Select the `fahrenheit-zed` folder.
+5. Select the `zed-fahrenheit-theme` folder.
 6. Open the theme selector with `theme selector: toggle`.
 7. Select `Fahrenheit`.
 
